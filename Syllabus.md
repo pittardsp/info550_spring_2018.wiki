@@ -55,12 +55,10 @@ The homework assignment is due by the indicated due date included with the assig
 
 ## Final Project
 
-This course includes a final project presentation that is scheduled to occur on the last day of class. Time allotted is 20 minutes though you can take longer if necessary. Remember that this is the culmination of your work over the semester and the presentation itself is a summary thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). The format of the final project should include the following. Note also that is should be available to the instructor in advance via a Github repository. 
+This will be discussed in greater detail during the first class but here is a summary. This course includes a final project presentation which is scheduled to occur on the last day of class. Time allotted is 20 minutes though you can take longer if necessary. Remember that this is the culmination of your work over the semester and the presentation itself is a summary thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). The format of the final project should include the following. Note also that is should be available to the instructor in advance via a Github repository. 
 
 * A PDF version of the summary presentation
 * Any reproducible research documents you created along the way
 * Code you wrote in support of the project (this can be a .Rmd file or Notebook)
 * An R Package if you take that approach
 * Supporting data sources (pointers to original raw data as well as any databases you created)
-
-Note that if you use a very large data source that it won't be possible to put it on your Github repository in which case you can provide a pointer to how one would find it. Github repositories are usually 1 GB or less so any data you supply along with it needs to fit within that limit. It's okay if you have larger data sources on your laptop or a server but the instructor will need access to those sources. This can be arranged in advance of course. 
