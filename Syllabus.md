@@ -62,3 +62,5 @@ This course includes a final project presentation that is scheduled to occur on 
 * Code you wrote in support of the project (this can be a .Rmd file or Notebook)
 * An R Package if you take that approach
 * Supporting data sources (pointers to original raw data as well as any databases you created)
+
+Note that if you use a very large data source that it won't be possible to put it on your Github repository in which case you can provide a pointer to how one would find it. Github repositories are usually 1 GB or less so any data you supply along with it needs to fit within that limit. It's okay if you have larger data sources on your laptop or a server but the instructor will need access to those sources. This can be arranged in advance of course. 
