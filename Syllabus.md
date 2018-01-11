@@ -11,7 +11,7 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 | **Course Title**            | Software Engineering                                         | 
 | **Location**                | Grace Crum Rollins 311                                    |  
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
-| **Class Schedule**          | 01/18/18 - 05/04/18, Thursdays, 5:00 - 6:50 PM                 |
+| **Class Schedule**          | 01/18/18 - 05/03/18, Thursdays, 5:00 - 6:50 PM                 |
 | **Instructor Office Hours** | Fridays, 2:00-3:00 PM, GCR 366 or by arrangement               |
 
 
