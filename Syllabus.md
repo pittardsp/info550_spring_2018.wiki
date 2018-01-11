@@ -47,8 +47,8 @@ Your work is governed by the [Rollins School of Public Health Honor Code](https:
 
 ## Emergencies 
 
-If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or sit for the Final exam then you must report it via email to the instructor, TA, and Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation, including any relevant documentation (e.g. physician letters), in support of your request for an exception. It is important to note that the instructor reserves the right to **not** accept the explanation. 
+If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or present your final project then you must report it via email to the instructor and Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation, including any relevant documentation (e.g. physician letters), in support of your request for an exception. It is important to note that the instructor reserves the right to **not** accept the explanation. 
 
-## Homework Assignments 
+## Homework Assignment
 
 The homework assignment is due by the indicated due date included with the assignment. Late submissions are accepted with a penalty of 15% for each day late. Submissions made later than three days from the due date will not be accepted and a grade of F will be given for that homework assignment. 
