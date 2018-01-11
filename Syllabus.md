@@ -17,7 +17,7 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 
 ## Textbook
 
-There is no official textbook for this course though the following texts might be helpful. However, I will also discuss the availability of high quality open source documentation for R so it is recommended that you wait until after the first session before purchasing any books at all. Also keep in mind that Emory offers a subscription to the technical series of Safari publications which includes many books on R, Python, and Data Science. All Emory students, faculty, and staff can access this via [this link](https://proxy.library.emory.edu/login?url=http://proquest.safaribooksonline.com/?uicode=emory)
+There is no official textbook for this course though the textbooks might be helpful. However, I will also discuss the availability of high quality, open source, FREE documentation for R so it is recommended that you wait until after the first session before considering the purchasing of any books. Also keep in mind that Emory offers a subscription to the technical series of Safari publications which includes many books on R, Python, and Data Science. All Emory students, faculty, and staff can access this via [this link](https://proxy.library.emory.edu/login?url=http://proquest.safaribooksonline.com/?uicode=emory)
 
 * [R for Beginners](https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf), Paradis, E.
 * [A Beginner's Guide to R](http://www.amazon.com/Beginners-Guide-Use-Alain-Zuur/dp/0387938362), Zuur, Ieno, Meesters
