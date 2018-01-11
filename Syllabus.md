@@ -52,3 +52,13 @@ If you have an emergency situation (medical or family) that you think will impac
 ## Homework Assignment
 
 The homework assignment is due by the indicated due date included with the assignment. Late submissions are accepted with a penalty of 15% for each day late. Submissions made later than three days from the due date will not be accepted and a grade of F will be given for that homework assignment. 
+
+## Final Project
+
+This course includes a final project presentation that is scheduled to occur on the last day of class. Time allotted is 20 minutes though you can take longer if necessary. Remember that this is the culmination of your work over the semester and the presentation itself is a summary thus you will be presenting conclusions based on software you have written to analyze a non-trivial data source(s). The format of the final project should include the following. Note also that is should be available to the instructor in advance via a Github repository. 
+
+* A PDF version of the summary presentation
+* Any reproducible research documents you created along the way
+* Code you wrote in support of the project (this can be a .Rmd file or Notebook)
+* An R Package if you take that approach
+* Supporting data sources (pointers to original raw data as well as any databases you created)
