@@ -3,19 +3,19 @@
 
 | Date     | Topic(s)  | Supplemental | 
 | ---------|-----------|----------------| 
-| 01/18/18 | Motivations, History, Importing Data  || 
-| 01/25/18 | Variables, Objects, Vectors  |  |  
-| 02/01/18 | Matrices and Factors  | |
-| 02/08/18 | Lists and Data Frames  | |
-| 02/15/18 | Data Frames and Control Statements  |  |
-| 02/22/18 | Functions Part 1   |            |
-| 03/01/18 | Functions Part 2 and Debugging   |         |
+| 01/18/18 | Introduction and Project Discussion  || 
+| 01/25/18 | Git for Software Management  |  |  
+| 02/01/18 | data.table for Large Data Management  | |
+| 02/08/18 | dplyr and Data Workflows  | |
+| 02/15/18 | Using SQL  |  |
+| 02/22/18 | Web APIs, XML, JSON   |            |
+| 03/01/18 | Graphics Tour |         |
 | 03/08/18 | **Spring Break NO CLASS** | |
-| 03/15/18 | Graphics Part 1 | |
-| 03/22/18 | Graphics Part 2 | |
-| 03/29/18 | Package Development Part 1 | |
-| 04/05/18 | Package Development Part 2 | |
-| 04/12/18 | Aggregation | |
-| 04/19/18 | Statistical Analysis | |
-| 04/26/18 | Git | |
+| 03/15/18 | Crime Data Walkthrough | |
+| 03/22/18 | Guest Lecture | |
+| 03/29/18 | Intro to Modeling | |
+| 04/05/18 | Clustering Methods | |
+| 04/12/18 | Amazon Web Services | |
+| 04/19/18 | Software Objects in R | |
+| 04/26/18 | tidy data | |
 | 05/03/18 | Presentations | |
