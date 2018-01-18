@@ -34,7 +34,7 @@ There is no official textbook for this course though the publications might be h
 
 ## Grading
 
-* Homework assignment: 20% (
+* Homework assignment: 20% 
 * Final Project and associated in class presentation 80% 
 
 ## Grade Scale
