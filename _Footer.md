@@ -1,1 +1,1 @@
-Emory University and Steve Pittard
+Copyright © 2018 Steve Pittard - All Rights Reserved
