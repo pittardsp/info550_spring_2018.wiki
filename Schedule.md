@@ -1,5 +1,5 @@
 ## Schedule 
-### Content and sequence subject to change at instructor's discretion
+### Content and sequence subject to change at instructor's discretion and availability of guest lecture
 
 | Date     | Topic(s)  | Supplemental | 
 | ---------|-----------|----------------| 
@@ -12,10 +12,10 @@
 | 03/01/18 | Graphics Tour |         |
 | 03/08/18 | **Spring Break NO CLASS** | |
 | 03/15/18 | Crime Data Walkthrough | |
-| 03/22/18 | Guest Lecture | |
+| 03/22/18 | Sentiment Analysis | |
 | 03/29/18 | Intro to Modeling | |
 | 04/05/18 | Clustering Methods | |
 | 04/12/18 | Amazon Web Services | |
 | 04/19/18 | Software Objects in R | |
-| 04/26/18 | tidy data | |
+| 04/26/18 | Guest Lecture | |
 | 05/03/18 | Presentations | |
