@@ -9,7 +9,6 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 * You have previous programming experience and skill
 * You know R and/or willing to learn it
 * Knowledge and use of other languages is fine BUT course content will be delivered in R 
-* All of the concepts we will cover exist in other languages
 
 ## Class Info
 
