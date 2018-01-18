@@ -1,5 +1,6 @@
 ## Schedule 
-### Content and sequence subject to change at instructor's discretion and availability of guest lecture
+### The content and sequence of material is subject to change at instructor's discretion and 
+availability of guest lecture
 
 | Date     | Topic(s)  | Supplemental | 
 | ---------|-----------|----------------| 
