@@ -14,7 +14,7 @@
 | 03/15/18 | Crime Data Walkthrough | |
 | 03/22/18 | Sentiment Analysis | |
 | 03/29/18 | Intro to Modeling | |
-| 04/05/18 | Clustering Methods | |
+| 04/05/18 | Guest Lecture and Clustering Methods | |
 | 04/12/18 | Amazon Web Services | |
 | 04/19/18 | Software Objects in R | |
 | 04/26/18 | Guest Lecture | |
